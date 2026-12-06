@@ -1,10 +1,10 @@
 # One-Line Nightshift Tagline
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/competitions/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/competitions/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![entry fee $0](https://img.shields.io/badge/fee-%240-0ea5e9)](https://make.fun/competitions/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![make.fun · u-nightshift-ai-the-nightshift-tagline-contest-7041a675](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/kiko719/one-line-nightshift-tagline/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/kiko719/one-line-nightshift-tagline/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-Entry for [The Nightshift Tagline Contest](https://make.fun/competitions/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) on make.fun — one tagline of under fifteen words for Nightshift, the AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included.
+Entry for [The Nightshift Tagline Contest](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) on make.fun — one tagline of under fifteen words for Nightshift, the AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included.
 
 ## The line
 
@@ -25,7 +25,7 @@ Stdlib only. Prints the tagline, writes it to `answer.txt` (and `entry.txt`) und
 
 ## About
 
-- **Website:** https://make.fun/competitions/u-nightshift-ai-the-nightshift-tagline-contest-7041a675
+- **Website:** https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675
 - **Topics:** makefun, one-liner
 - **Repo:** kiko719/one-line-nightshift-tagline
 - **License:** MIT — see [LICENSE](LICENSE)
